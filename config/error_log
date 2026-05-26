@@ -1,0 +1,180 @@
+[26-Dec-2025 06:54:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/ykcanva.com/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/ykcanva.com/config/database.php on line 19
+[26-Dec-2025 06:54:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/ykcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/ykcanva.com/config/mail.php on line 17
+[26-Dec-2025 06:54:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/ykcanva.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/ykcanva.com/config/app.php on line 16
+[26-Dec-2025 06:54:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/ykcanva.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/ykcanva.com/config/services.php on line 18
+[04-Feb-2026 10:33:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/database.php on line 19
+[04-Feb-2026 23:31:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/database.php on line 19
+[04-Feb-2026 23:31:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[04-Feb-2026 23:31:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/app.php on line 16
+[04-Feb-2026 23:31:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/services.php on line 18
+[04-Feb-2026 23:33:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/cache.php on line 18
+[04-Feb-2026 23:36:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/auth.php on line 17
+[04-Feb-2026 23:36:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/filesystems.php on line 16
+[04-Feb-2026 23:36:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/queue.php on line 16
+[04-Feb-2026 23:36:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/session.php on line 21
+[04-Feb-2026 23:36:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/logging.php on line 21
+[06-Feb-2026 09:25:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/database.php on line 19
+[09-Feb-2026 03:44:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/database.php on line 19
+[09-Feb-2026 03:44:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[09-Feb-2026 03:44:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/app.php on line 16
+[09-Feb-2026 03:44:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/services.php on line 18
+[09-Feb-2026 03:45:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/cache.php on line 18
+[09-Feb-2026 03:49:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/auth.php on line 17
+[09-Feb-2026 03:49:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/filesystems.php on line 16
+[09-Feb-2026 03:49:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/queue.php on line 16
+[09-Feb-2026 03:49:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/session.php on line 21
+[09-Feb-2026 03:49:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/logging.php on line 21
+[12-Feb-2026 17:52:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/services.php on line 18
+[12-Feb-2026 17:52:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[19-Feb-2026 04:48:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/database.php on line 19
+[19-Feb-2026 04:48:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[19-Feb-2026 04:48:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/app.php on line 16
+[19-Feb-2026 04:48:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/services.php on line 18
+[19-Feb-2026 04:49:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/cache.php on line 18
+[19-Feb-2026 04:53:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/auth.php on line 17
+[19-Feb-2026 04:53:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/filesystems.php on line 16
+[19-Feb-2026 04:53:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/queue.php on line 16
+[19-Feb-2026 04:53:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/session.php on line 21
+[19-Feb-2026 04:53:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/logging.php on line 21
+[17-Mar-2026 01:30:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[17-Mar-2026 01:30:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[17-Mar-2026 15:02:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[30-Mar-2026 08:37:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[25-Apr-2026 01:09:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/database.php on line 19
+[25-Apr-2026 01:09:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/mail.php on line 17
+[04-May-2026 16:53:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/zegoogle/urcanva.com/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/config/database.php on line 19

@@ -1,0 +1,12 @@
+[04-Feb-2026 23:36:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/zegoogle/urcanva.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/bootstrap/app.php on line 7
+[09-Feb-2026 03:49:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/zegoogle/urcanva.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/bootstrap/app.php on line 7
+[19-Feb-2026 04:53:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/zegoogle/urcanva.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/zegoogle/urcanva.com/bootstrap/app.php on line 7
