@@ -13,41 +13,59 @@ class ImageController extends Controller
 {
     public function showImage(Request $request)
     {
-      //  $referrer = $request->header('referer');
-       // $current_url = url()->full();
-       // $this->storeReferrer($referrer,$current_url);
-      //  $this->blockBots();
-
         $segment = Route::current()->parameter('segment');
 
-
-        $Link =  Link::where('image_name',$segment)->first();
+        $Link = Link::where('image_name', $segment)->first();
 
         if ($Link !== null && $Link->image_upload !== null) {
-            $imagePath = public_path('uploads/' . $Link->image_upload );
+            $imagePath = public_path('uploads/' . $Link->image_upload);
         } elseif ($Link !== null && $Link->image_url !== null) {
             $imagePath = $Link->image_url;
         } else {
-            $imagePath = public_path('uploads/beef.jpg' );
+            $imagePath = public_path('uploads/beef.jpg');
         }
 
-        if(str_contains($request->headers->get('referer'), 'facebook.com')) {
-            $redirect_url =  $Link->facebook_link ;
-        }else{
-            $redirect_url =  $Link->all_link ;
-        }
+        // Internal redirect route
+        $internalRedirect = route('image.redirect', [
+            'segment' => $segment
+        ]);
 
-        if (file_exists( $imagePath )) {
-            return response()->stream(function() use ($imagePath) {
+        if (file_exists($imagePath)) {
+
+            return response()->stream(function () use ($imagePath) {
                 echo file_get_contents($imagePath);
             }, 200, [
                 'Content-Type' => mime_content_type($imagePath),
                 'Content-Disposition' => 'inline; filename="' . basename($imagePath) . '"',
-                'Refresh' => '001;url=' . $redirect_url
+
+                // Redirect to same domain first
+                'Refresh' => '1;url=' . $internalRedirect
             ]);
+
         } else {
-            return Redirect::to($redirect_url);
+
+            return redirect()->route('image.redirect', [
+                'segment' => $segment
+            ]);
+
         }
+    }
+
+    public function redirectPage(Request $request, $segment)
+    {
+        $Link = Link::where('image_name', $segment)->first();
+
+        if (!$Link) {
+            abort(404);
+        }
+
+        if (str_contains($request->headers->get('referer'), 'facebook.com')) {
+            $redirect_url = $Link->facebook_link;
+        } else {
+            $redirect_url = $Link->all_link;
+        }
+
+        return redirect()->away($redirect_url);
     }
 
     public function storeReferrer($referrer, $current_url )
